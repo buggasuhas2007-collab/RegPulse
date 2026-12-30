@@ -1,0 +1,15 @@
+# Copy this file to config/teams/<team_id>.yaml for manual onboarding
+team_id: team_template
+team_name: Example Risk Team
+background: >
+  Brief 2-3 sentence description of what this team does and which business
+  lines or products it supports.
+responsibilities:
+  - credit risk
+  - market risk
+  - regulatory reporting
+jurisdictions:
+  - EU
+  - UK
+contact_name: Jane Doe
+telegram_chat_id: "123456789"
